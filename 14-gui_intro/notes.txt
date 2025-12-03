@@ -1,0 +1,8 @@
+### Introduction to GUI programming ###
+# https://wiki.python.org/moin/GuiProgramming
+
+# Interface GUI to Jupiter Notebook
+# >> pip install notebook
+# >> jupyter notebook
+# VSCODE: https://code.visualstudio.com/docs/datascience/jupyter-notebooks
+
